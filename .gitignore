@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Pytest cache
+.pytest_cache/
+.pytest/
+
+# FAISS Vector Index (built dynamically)
+faiss_index/
+rag/faiss_index/
+
+# IDE files
+.vscode/
+.idea/
+.gemini/
